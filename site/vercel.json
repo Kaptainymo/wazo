@@ -54,5 +54,11 @@
    "destination": "/he/pricing#refunds",
    "permanent": true
   }
+ ],
+ "crons": [
+  {
+   "path": "/api/config?keepalive=1",
+   "schedule": "0 6 * * *"
+  }
  ]
 }
